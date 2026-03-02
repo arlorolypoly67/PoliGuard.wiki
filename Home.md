@@ -53,7 +53,7 @@ PoliGuard is open-source! We welcome contributions, bug reports, and feature req
 2. Create a new branch for your feature/bugfix  
 3. Submit a pull request  
 
-Please read the [Contributing Guidelines](#contributing) before submitting.
+Please read the [Contributing Guidelines](https://github.com/arlorolypoly67/PoliGuard/wiki/contributing) before submitting.
 
 ---
 
@@ -62,7 +62,7 @@ Please read the [Contributing Guidelines](#contributing) before submitting.
 If you encounter issues or have questions:  
 
 - Open an issue on GitHub  
-- Check the [FAQ](#faq)  
+- Check the [FAQ](https://github.com/arlorolypoly67/PoliGuard/wiki/faq)  
 - Contact the maintainers directly via GitHub  
 
 ---
