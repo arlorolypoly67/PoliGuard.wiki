@@ -16,7 +16,7 @@ Welcome to **PoliGuard**, a lightweight and powerful security tool designed to k
 
 ## 📥 Installation
 
-1. Download the latest release from the [Releases](#) page.  
+1. Download the latest release from the [Releases](https://github.com/arlorolypoly67/PoliGuard/releases) page.  
 2. Extract the contents to a folder on your system.  
 3. Run `PoliGuard.exe` as administrator for full functionality.  
 
@@ -31,7 +31,7 @@ Welcome to **PoliGuard**, a lightweight and powerful security tool designed to k
 3. Add or remove IPs from the firewall rules.  
 4. Enable **Realtime Protection** to start monitoring.  
 
-For detailed instructions, see the [User Guide](#user-guide).
+For detailed instructions, see the [User Guide](https://github.com/arlorolypoly67/PoliGuard/wiki/user-guide).
 
 ---
 
@@ -69,4 +69,4 @@ If you encounter issues or have questions:
 
 ## ⚖️ License
 
-PoliGuard is released under the MIT License. See [LICENSE](#license) for details.
+PoliGuard is released under the MIT License. See [LICENSE](https://github.com/arlorolypoly67/PoliGuard/blob/main/LICENSE) for details.
