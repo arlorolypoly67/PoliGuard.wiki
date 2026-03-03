@@ -49,7 +49,7 @@ Welcome to **PoliGuard**, a lightweight and powerful security tool designed to k
    <img width="1170" height="747" alt="image" src="https://github.com/user-attachments/assets/e7f55a65-b782-4322-8397-7b94290c3d57" />
 
 4. RealTime Monitor
-   * I'll just do it later, here's a screenshot
+   * Also self-explanatory
    <img width="1179" height="749" alt="image" src="https://github.com/user-attachments/assets/b472ca16-6263-477a-972c-41193f2db921" />
 
    
